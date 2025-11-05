@@ -1,0 +1,58 @@
+h1 {
+    color: #4400ff;
+    font-size: 100px;
+    /*border-left: 20px solid rgb(47, 0, 255);
+    border-bottom: 10px solid red;*/
+
+}
+h1:hover{
+    color:red
+}
+p{
+    color:rgb(0, 0, 0);
+}
+
+
+
+a{
+    color:green
+}
+
+a:hover{
+    color: rgb(251, 0, 255);
+    font-size: 50px;
+}
+a:active{
+    color:orange;
+}
+
+.red{
+    color:rgb(0, 255, 94);
+}
+
+.strike{
+    text-decoration: line-through;
+}
+
+img{
+    border-left: 20px solid rgb(47, 0, 255);
+    border-bottom: 10px solid red;
+    border-right:10px solid #ff0000;
+    border-top:10px solid #4400ff;
+}
+
+img:hover{
+    border-left: 20px solid rgb(255, 0, 0);
+    border-bottom: 10px solid rgb(17, 0, 255);
+    border-right:10px solid rgb(17, 0, 255);
+    border-top:10px solid rgb(255, 0, 0);
+}
+
+h2{
+    border-left: 20px solid rgb(255, 0, 0);
+    border-bottom: 10px solid red;
+}
+
+ol{
+    line-height: 1.5;
+}
